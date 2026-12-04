@@ -51,7 +51,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")
 	hl.exec_cmd("/home/dentiix/.config/hypr/rotate.sh &")
 	hl.exec_cmd("sleep 2 && nym-vpn-app")
-	hl.exec_cmd("sleep 3 && nextcloud --background")
+	hl.exec_cmd("sleep 4 && nextcloud --background")
 	hl.timer(function()
 		hl.exec_cmd("rfkill block bluetooth")
 	end, { timeout = 2500, type = "oneshot" })
@@ -413,6 +413,13 @@ hl.window_rule({
 
 	move = "20 monitor_h-120",
 	float = true,
+})
+
+-- Window rule damit NymVPN besser aussieht
+hl.window_rule({
+	match = { class = "^(nym-vpn-app)$" },
+	size = { 1280, 720 },
+	center = true,
 })
 
 -- Touchscreen (Finger) an eDP-1 binden
