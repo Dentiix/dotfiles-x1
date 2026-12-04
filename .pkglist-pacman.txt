@@ -10,6 +10,7 @@ brightnessctl
 btop
 clang
 cmake
+cmatrix
 cowsay
 discord
 dmidecode
@@ -92,6 +93,7 @@ texlive-mathscience
 texlive-meta
 thermald
 tk
+torbrowser-launcher
 ttf-dejavu
 ttf-jetbrains-mono-nerd
 ttf-liberation

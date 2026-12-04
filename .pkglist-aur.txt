@@ -1,6 +1,8 @@
 betterbird-bin
 iio-sensor-proxy-git
 neofetch
+nym-vpn-app-bin
+nym-vpnd-bin
 waybar-git
 yay
 zotero-bin
