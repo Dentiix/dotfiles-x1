@@ -51,7 +51,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("/usr/lib/hyprpolkitagent/hyprpolkitagent")
 	hl.exec_cmd("/home/dentiix/.config/hypr/rotate.sh &")
 	hl.exec_cmd("sleep 2 && nym-vpn-app")
-	hl.exec_cmd("sleep 4 && nextcloud --background")
+	hl.exec_cmd("sleep 5 && nextcloud --background")
 	hl.timer(function()
 		hl.exec_cmd("rfkill block bluetooth")
 	end, { timeout = 2500, type = "oneshot" })
@@ -319,8 +319,8 @@ for i = 1, 10 do
 end
 
 -- Example special workspace (scratchpad)
--- hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
--- hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
