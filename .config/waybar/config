@@ -6,7 +6,7 @@
 
     "modules-left": ["hyprland/workspaces"],
     "modules-center": ["clock"],
-    "modules-right": ["custom/rnote-brightness", "custom/rnote-clip", "tray", "disk", "memory", "cpu", "temperature" ,"wireplumber", "battery", "hyprland/language", "bluetooth", "network"],
+    "modules-right": ["custom/rnote-brightness", "custom/rnote-clip", "tray", "custom/nym", "disk", "memory", "cpu", "temperature" ,"wireplumber", "battery", "hyprland/language", "bluetooth", "network"],
 
     "hyprland/workspaces": {
         "format": "<span size='larger'>{icon}</span>",
@@ -103,6 +103,14 @@
         "spacing": 16
     },
 
+    "custom/nym": {
+        "exec": "~/.config/hypr/nym-status.sh",
+        "return-type": "json",
+        "format": "{}",
+        "tooltip": true,
+        "restart-interval": 5
+    },
+
     "custom/rnote-clip": {
         "exec": "printf '{\"text\": \"\udb83\ude51 \", \"tooltip\": \"take a screenshot and save it to clipboard\", \"class\": \"active\"}\\n'",
         "exec-if": "pgrep -x rnote",
@@ -119,16 +127,6 @@
     "interval": 3,
     "on-click": "~/.config/hypr/cycle_brightness.sh"
 }
-	//     "custom/platform-profile": {
-	// "format": "{icon} ",
-	// "exec": "~/.config/waybar/platform_profile.sh",
-	// "return-type": "json",
-	// "restart-interval": 1,
-	// "format-icons": {
-	//     "quiet": "\udb80\udf2a",
-	//     "balanced": "\udb80\ude10",
-	// },
-	//    },
 
     // "idle_inhibitor": {
     //     "format": "{icon}",
