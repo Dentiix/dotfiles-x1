@@ -2,6 +2,7 @@ betterbird-bin
 iio-sensor-proxy-git
 neofetch
 nym-vpn-app-bin
+nym-vpnc-bin
 nym-vpnd-bin
 waybar-git
 yay
